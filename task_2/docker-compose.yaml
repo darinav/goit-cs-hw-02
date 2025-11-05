@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:13
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=567234
+      - POSTGRES_DB=hw02
+    volumes:
+      - ./postgres-data:/var/lib/postgresql/data 
+  
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
