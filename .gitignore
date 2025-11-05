@@ -1,34 +1,30 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*.class
-
-# C extensions
-*.so
-
-# Virtual environments
-.env/
-.venv/
-env/
-venv/
-ENV/
-
-# PyCharm
-.idea/
-
-# Test / coverage
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Logs
-*.log
-
-# Mac/Linux
+# Operating System files
 .DS_Store
 
-# Others
-*.egg-info/
-*.egg
-dist/
-build/
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Python compiled files
+__pycache__/
+*.pyc
+
+# IDE and Editor configurations (e.g., PyCharm, IntelliJ)
+.idea/
+.vscode/
+*.iml
+/shelf/
+/workspace.xml
+/httpRequests/
+/dataSources/
+/dataSources.local.xml
+
+# Docker and Build artifacts
+# Ignore the directory created by the PostgreSQL volume for database persistence
+postgres-data/
+
+# Log files and temporary files
+*.log
+tmp/
